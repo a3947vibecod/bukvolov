@@ -1,0 +1,12 @@
+# APK builds
+*.apk
+
+# Android build folder
+android_build/
+
+# Installer
+installer/
+
+# OS files
+Thumbs.db
+Desktop.ini
